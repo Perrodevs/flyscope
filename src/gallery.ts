@@ -11,9 +11,16 @@ export interface GalleryImage {
   licenseUrl: string;
 }
 
-const schlegel = "Philipp Schlegel (University of Cambridge / MRC LMB) · FlyWire.ai";
-const by4 = { license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/" };
-const by2 = { license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/" };
+const schlegel =
+  "Philipp Schlegel (University of Cambridge / MRC LMB) · FlyWire.ai";
+const by4 = {
+  license: "CC BY 4.0",
+  licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+};
+const by2 = {
+  license: "CC BY 2.0",
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+};
 
 export const gallery: GalleryImage[] = [
   {
@@ -49,19 +56,25 @@ export const gallery: GalleryImage[] = [
       "En esta foto de la mosca de la fruta se distinguen el ojo compuesto rojo y el ala translúcida. Cada ojo compuesto tiene muchas lentes pequeñas.",
     ],
     author: "michael · Flickr / Wikimedia Commons",
-    source: "https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_-_Fruit_fly.png",
+    source:
+      "https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_-_Fruit_fly.png",
     ...by2,
   },
   {
     id: "mushroom-bodies",
     image: "gallery/mushroom-bodies.webp",
-    title: ["Mushroom bodies in fluorescence", "Mushroom bodies en fluorescencia"],
+    title: [
+      "Mushroom bodies in fluorescence",
+      "Mushroom bodies en fluorescencia",
+    ],
     description: [
       "Three fluorescent labeling patterns appear separately on the left. Aligning the confocal scans lets the researchers overlay them and compare the labeled cells on the right.",
       "A la izquierda aparecen por separado tres patrones de marcado fluorescente. Al alinear las imágenes de microscopía confocal, el equipo pudo superponerlas y comparar las células marcadas a la derecha.",
     ],
-    author: "Arnim Jenett, Johannes E. Schindelin & Martin Heisenberg · BMC Bioinformatics",
-    source: "https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_brain_expression_patterns.jpg",
+    author:
+      "Arnim Jenett, Johannes E. Schindelin & Martin Heisenberg · BMC Bioinformatics",
+    source:
+      "https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_brain_expression_patterns.jpg",
     ...by2,
   },
   {
@@ -79,7 +92,10 @@ export const gallery: GalleryImage[] = [
   {
     id: "whole-brain",
     image: "gallery/whole-brain.webp",
-    title: ["The whole-brain reconstruction", "La reconstrucción del cerebro completo"],
+    title: [
+      "The whole-brain reconstruction",
+      "La reconstrucción del cerebro completo",
+    ],
     description: [
       "Neurons traced from electron microscopy fill this reconstruction of an adult female fly brain. The colors distinguish structures in the rendering.",
       "Las neuronas trazadas a partir de microscopía electrónica llenan esta reconstrucción del cerebro de una hembra adulta. El color distingue estructuras en la imagen.",
