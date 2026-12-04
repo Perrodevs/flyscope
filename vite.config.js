@@ -23,6 +23,11 @@ export default defineConfig({
         });
       },
       generateBundle() {
+        this.emitFile({
+          type: "asset",
+          fileName: "licenses/flyscope.txt",
+          source: readFileSync("LICENSE"),
+        });
         for (const [name, path] of Object.entries(documents))
           this.emitFile({
             type: "asset",
